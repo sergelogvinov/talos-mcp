@@ -5,7 +5,7 @@ go 1.27.3
 require (
 	filippo.io/age v1.3.2
 	github.com/cosi-project/runtime v1.16.4
-	github.com/google/jsonschema-go v0.4.3
+	github.com/google/jsonschema-go v0.4.4
 	github.com/modelcontextprotocol/go-sdk v1.8.0
 	github.com/siderolabs/discovery-api v0.1.8
 	github.com/siderolabs/talos/pkg/machinery v1.14.5
